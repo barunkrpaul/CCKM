@@ -1,3 +1,5 @@
+![Python](https://img.shields.io/badge/Python-3.10+-blue)
+![License](https://img.shields.io/badge/License-MIT-green)
 CCKM: A Modified k-means Clustering using Concentric Circles
 
 Overview
