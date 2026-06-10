@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+
+title: "CCKM: A Modified k-means Clustering using Concentric Circles"
+
+authors:
+  - family-names: Paul
+    given-names: Barun Kr
+
+  - family-names: Giri
+    given-names: Kinsuk
+
+version: 1.0.0
+
+date-released: 2026-06-10
+
+license: MIT
+
+message: "If you use this software, please cite the associated paper."
