@@ -2,7 +2,7 @@
 ![License](https://img.shields.io/badge/License-MIT-green)
 CCKM: A Modified k-means Clustering using Concentric Circles
 
-Overview
+Overview of this work
 
 CCKM (Concentric Circle Based k-means) is a novel centroid initialization method for k-means clustering.
 
