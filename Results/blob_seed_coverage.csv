@@ -1,7 +1,0 @@
-k,method,blobs_with_a_seed,blobs_covered_after_lloyd
-3,CCKM,2,2
-3,CCKM-noQ,2,3
-10,CCKM,5,7
-10,CCKM-noQ,4,9
-20,CCKM,8,14
-20,CCKM-noQ,4,18
