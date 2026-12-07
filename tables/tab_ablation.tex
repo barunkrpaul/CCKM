@@ -1,0 +1,30 @@
+\begin{table}[htbp]
+\caption{Ablation study: CCKM (centroid of the densest quadrant of each annulus) against CCKM-noQ (centroid of the whole annulus). The better value per dataset is in bold.}
+\label{tab:ablation}
+\centering
+\scriptsize
+\begin{tabular}{@{}lcccccccc@{}}
+\toprule
+ & \multicolumn{2}{c}{ARI} & \multicolumn{2}{c}{SH} & \multicolumn{2}{c}{WCSS} & \multicolumn{2}{c}{IT} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}
+Dataset & noQ & CCKM & noQ & CCKM & noQ & CCKM & noQ & CCKM \\
+\midrule
+Iris & \textbf{0.6451} & 0.4699 & 0.4554 & \textbf{0.4986} & \textbf{142.1} & 197.7 & 7 & \textbf{2} \\
+Seeds & 0.7733 & \textbf{0.7841} & 0.4007 & \textbf{0.4017} & \textbf{430.7} & \textbf{430.7} & 8 & \textbf{4} \\
+Ecoli & 0.4459 & \textbf{0.5835} & 0.2884 & \textbf{0.3024} & \textbf{550.5} & 571.7 & 30 & \textbf{11} \\
+Tetra & \textbf{1.0000} & \textbf{1.0000} & \textbf{0.5058} & \textbf{0.5058} & \textbf{287.8} & \textbf{287.8} & \textbf{4} & 6 \\
+Chainlink & \textbf{-0.0008} & \textbf{-0.0008} & \textbf{0.2834} & \textbf{0.2834} & \textbf{2183.1} & \textbf{2183.1} & \textbf{13} & 26 \\
+Flame & \textbf{0.4649} & 0.4202 & 0.3596 & \textbf{0.3687} & 305.0 & \textbf{296.8} & \textbf{2} & 6 \\
+Pathbased & \textbf{0.4797} & \textbf{0.4797} & \textbf{0.5092} & \textbf{0.5092} & \textbf{196.7} & \textbf{196.7} & 7 & \textbf{6} \\
+Aggregation & 0.5913 & \textbf{0.6967} & 0.4491 & \textbf{0.4649} & 165.6 & \textbf{147.6} & \textbf{15} & 21 \\
+R15 & 0.7239 & \textbf{0.8285} & 0.4539 & \textbf{0.6095} & 189.9 & \textbf{73.0} & \textbf{8} & 11 \\
+D31 & 0.7228 & \textbf{0.7286} & \textbf{0.4956} & 0.4955 & 129.6 & \textbf{129.1} & \textbf{29} & 31 \\
+Jain & \textbf{0.5528} & \textbf{0.5528} & \textbf{0.5045} & \textbf{0.5045} & \textbf{322.3} & \textbf{322.3} & 7 & \textbf{6} \\
+Compound & \textbf{0.4997} & 0.4544 & 0.4157 & \textbf{0.4335} & \textbf{86.9} & 91.6 & \textbf{10} & 11 \\
+Wine & 0.8636 & \textbf{0.9149} & 0.2828 & \textbf{0.2859} & 1279.7 & \textbf{1278.8} & \textbf{4} & 5 \\
+Glass & \textbf{0.2318} & 0.2036 & \textbf{0.3508} & 0.3408 & \textbf{834.7} & 849.8 & \textbf{7} & \textbf{7} \\
+Yeast & 0.1669 & \textbf{0.1810} & 0.1888 & \textbf{0.2051} & 5374.8 & \textbf{4051.4} & \textbf{26} & 55 \\
+Vehicle & \textbf{0.0854} & \textbf{0.0854} & \textbf{0.3974} & 0.3973 & 7583.3 & \textbf{7581.8} & \textbf{5} & 9 \\
+\bottomrule
+\end{tabular}
+\end{table}

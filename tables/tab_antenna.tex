@@ -1,0 +1,33 @@
+\begin{table}[htbp]
+\caption{Comparison of CCKM with the seeding step of ANTENNA applied to all features (ANTENNA-S). Both methods are deterministic. Initialisation times are medians of five repetitions, in milliseconds. A dash marks the dataset on which the ANTENNA procedure yields no seeds. The better value per dataset is in bold.}
+\label{tab:antenna}
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{@{}lcccccccccc@{}}
+\toprule
+ & \multicolumn{2}{c}{ARI} & \multicolumn{2}{c}{SH} & \multicolumn{2}{c}{WCSS} & \multicolumn{2}{c}{IT} & \multicolumn{2}{c}{Init.\ time} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}\cmidrule(lr){10-11}
+Dataset & ANT-S & CCKM & ANT-S & CCKM & ANT-S & CCKM & ANT-S & CCKM & ANT-S & CCKM \\
+\midrule
+Iris & \textbf{0.6451} & 0.4699 & 0.4554 & \textbf{0.4986} & \textbf{142.1} & 197.7 & 9 & \textbf{2} & 2.00 & \textbf{0.33} \\
+Seeds & 0.7730 & \textbf{0.7841} & \textbf{0.4041} & 0.4017 & 431.1 & \textbf{430.7} & 8 & \textbf{4} & 1.54 & \textbf{0.21} \\
+Ecoli & 0.4277 & \textbf{0.5835} & \textbf{0.3477} & 0.3024 & 1078.1 & \textbf{571.7} & \textbf{4} & 11 & 32.58 & \textbf{0.25} \\
+Tetra & \textbf{1.0000} & \textbf{1.0000} & \textbf{0.5058} & \textbf{0.5058} & \textbf{287.8} & \textbf{287.8} & \textbf{3} & 6 & 0.65 & \textbf{0.24} \\
+Chainlink & \textbf{0.2203} & -0.0008 & 0.2674 & \textbf{0.2834} & 2279.8 & \textbf{2183.1} & \textbf{5} & 26 & 0.57 & \textbf{0.25} \\
+Flame & \textbf{0.4202} & \textbf{0.4202} & \textbf{0.3687} & \textbf{0.3687} & \textbf{296.8} & \textbf{296.8} & \textbf{6} & \textbf{6} & 0.41 & \textbf{0.17} \\
+Pathbased & \textbf{0.4797} & \textbf{0.4797} & \textbf{0.5092} & \textbf{0.5092} & \textbf{196.7} & \textbf{196.7} & 8 & \textbf{6} & 0.32 & \textbf{0.24} \\
+Aggregation & \textbf{0.7759} & 0.6967 & 0.4483 & \textbf{0.4649} & 183.1 & \textbf{147.6} & \textbf{10} & 21 & 10.41 & \textbf{0.25} \\
+R15 & 0.6259 & \textbf{0.8285} & 0.5345 & \textbf{0.6095} & \textbf{32.4} & 73.0 & 14 & \textbf{11} & 9.51 & \textbf{0.40} \\
+D31 & -- & 0.7286 & -- & 0.4955 & -- & 129.1 & -- & 31 & -- & 0.36 \\
+Jain & 0.5294 & \textbf{0.5528} & 0.5034 & \textbf{0.5045} & 322.4 & \textbf{322.3} & 7 & \textbf{6} & 0.33 & \textbf{0.18} \\
+Compound & \textbf{0.4951} & 0.4544 & 0.4216 & \textbf{0.4335} & \textbf{87.1} & 91.6 & \textbf{11} & \textbf{11} & 4.52 & \textbf{0.20} \\
+Wine & 0.8456 & \textbf{0.9149} & 0.2807 & \textbf{0.2859} & 1282.5 & \textbf{1278.8} & 10 & \textbf{5} & 6.67 & \textbf{0.21} \\
+Glass & \textbf{0.2610} & 0.2036 & \textbf{0.3441} & 0.3408 & \textbf{831.3} & 849.8 & 9 & \textbf{7} & 34.22 & \textbf{0.23} \\
+Yeast & 0.1604 & \textbf{0.1810} & 0.1823 & \textbf{0.2051} & \textbf{4045.2} & 4051.4 & \textbf{29} & 55 & 226.44 & \textbf{0.35} \\
+Vehicle & 0.0685 & \textbf{0.0854} & 0.2437 & \textbf{0.3973} & \textbf{6671.9} & 7581.8 & 16 & \textbf{9} & 326.77 & \textbf{0.38} \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

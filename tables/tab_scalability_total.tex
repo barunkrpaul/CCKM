@@ -1,0 +1,30 @@
+\begin{table}[htbp]
+\caption{Scalability experiment on synthetic Gaussian blobs ($d=10$, standardised): median total runtime (initialisation plus Lloyd phase). Stochastic methods: five seeds; deterministic methods: median initialisation time plus one Lloyd run. A dash marks a method that was not run at that size.}
+\label{tab:scalabilitytotal}
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{@{}rrcccccccc@{}}
+\toprule
+$n$ & $k$ & Random & KM++ & KM$\|$ & MaxMin & ECKM & FGKM & GKM++ & CCKM \\
+\midrule
+$10^{3}$ & 3 & 1.5\,ms & 1.5\,ms & 3.8\,ms & 1.6\,ms & 43\,ms & 17\,ms & 43\,ms & 2.2\,ms \\
+$10^{3}$ & 10 & 1.6\,ms & 2.2\,ms & 6.8\,ms & 1.1\,ms & 36\,ms & 57\,ms & 312\,ms & 1.5\,ms \\
+$10^{3}$ & 20 & 1.3\,ms & 1.9\,ms & 9.7\,ms & 1.4\,ms & 48\,ms & 154\,ms & 1.15\,s & 1.6\,ms \\
+\midrule
+$10^{4}$ & 3 & 4.2\,ms & 5.2\,ms & 25\,ms & 3.9\,ms & 8.65\,s & 3.75\,s & 462\,ms & 8.1\,ms \\
+$10^{4}$ & 10 & 5.7\,ms & 9.4\,ms & 64\,ms & 6.1\,ms & 5.70\,s & 13.21\,s & 4.00\,s & 8.7\,ms \\
+$10^{4}$ & 20 & 9.6\,ms & 16\,ms & 168\,ms & 8.1\,ms & 4.59\,s & 30.16\,s & 17.07\,s & 12\,ms \\
+\midrule
+$10^{5}$ & 3 & 25\,ms & 32\,ms & 290\,ms & 31\,ms & -- & -- & -- & 63\,ms \\
+$10^{5}$ & 10 & 85\,ms & 88\,ms & 808\,ms & 71\,ms & -- & -- & -- & 182\,ms \\
+$10^{5}$ & 20 & 107\,ms & 206\,ms & 2.32\,s & 101\,ms & -- & -- & -- & 140\,ms \\
+\midrule
+$10^{6}$ & 3 & 351\,ms & 733\,ms & 4.41\,s & 598\,ms & -- & -- & -- & 972\,ms \\
+$10^{6}$ & 10 & 568\,ms & 1.13\,s & 13.09\,s & 766\,ms & -- & -- & -- & 915\,ms \\
+$10^{6}$ & 20 & 1.16\,s & 2.65\,s & 26.91\,s & 1.46\,s & -- & -- & -- & 1.37\,s \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

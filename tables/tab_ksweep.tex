@@ -1,0 +1,18 @@
+\begin{table}[htbp]
+\caption{Initialisation time against the number of clusters $k$ at fixed size ($n = 2\times10^{5}$, $d = 10$, synthetic Gaussian blobs): median of five repetitions, in milliseconds.}
+\label{tab:ksweep}
+\centering
+\small
+\begin{tabular}{@{}rccc@{}}
+\toprule
+$k$ & KM++ & MaxMin & CCKM \\
+\midrule
+2 & 13.5 & 22.3 & 41.9 \\
+5 & 41.1 & 31.9 & 50.1 \\
+10 & 78.6 & 52.0 & 41.1 \\
+20 & 155.5 & 101.8 & 38.2 \\
+50 & 465.1 & 297.3 & 38.4 \\
+100 & 887.3 & 529.0 & 54.0 \\
+\bottomrule
+\end{tabular}
+\end{table}

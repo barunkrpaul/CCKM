@@ -1,0 +1,30 @@
+\begin{table}[htbp]
+\caption{Scalability experiment on synthetic Gaussian blobs ($d=10$, standardised): median initialisation time. Stochastic methods: five seeds; deterministic methods: median of three repetitions of the initialisation. A dash marks a method that was not run at that size.}
+\label{tab:scalability}
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{@{}rrcccccccc@{}}
+\toprule
+$n$ & $k$ & Random & KM++ & KM$\|$ & MaxMin & ECKM & FGKM & GKM++ & CCKM \\
+\midrule
+$10^{3}$ & 3 & 0.06\,ms & 0.23\,ms & 2.6\,ms & 0.13\,ms & 42\,ms & 15\,ms & 41\,ms & 0.41\,ms \\
+$10^{3}$ & 10 & 0.05\,ms & 0.52\,ms & 5.7\,ms & 0.25\,ms & 34\,ms & 56\,ms & 310\,ms & 0.25\,ms \\
+$10^{3}$ & 20 & 0.04\,ms & 0.83\,ms & 8.6\,ms & 0.44\,ms & 45\,ms & 152\,ms & 1.15\,s & 0.28\,ms \\
+\midrule
+$10^{4}$ & 3 & 0.06\,ms & 1.2\,ms & 20\,ms & 1.0\,ms & 8.65\,s & 3.75\,s & 459\,ms & 1.5\,ms \\
+$10^{4}$ & 10 & 0.05\,ms & 3.1\,ms & 58\,ms & 2.7\,ms & 5.66\,s & 13.21\,s & 4.00\,s & 1.6\,ms \\
+$10^{4}$ & 20 & 0.08\,ms & 7.5\,ms & 158\,ms & 5.0\,ms & 4.58\,s & 30.16\,s & 17.06\,s & 1.5\,ms \\
+\midrule
+$10^{5}$ & 3 & 0.09\,ms & 12\,ms & 264\,ms & 12\,ms & -- & -- & -- & 18\,ms \\
+$10^{5}$ & 10 & 0.11\,ms & 45\,ms & 757\,ms & 38\,ms & -- & -- & -- & 25\,ms \\
+$10^{5}$ & 20 & 0.09\,ms & 86\,ms & 2.22\,s & 67\,ms & -- & -- & -- & 19\,ms \\
+\midrule
+$10^{6}$ & 3 & 0.09\,ms & 254\,ms & 4.08\,s & 299\,ms & -- & -- & -- & 390\,ms \\
+$10^{6}$ & 10 & 0.11\,ms & 660\,ms & 12.33\,s & 512\,ms & -- & -- & -- & 336\,ms \\
+$10^{6}$ & 20 & 0.10\,ms & 1.32\,s & 26.35\,s & 1.01\,s & -- & -- & -- & 329\,ms \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

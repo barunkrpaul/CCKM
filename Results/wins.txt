@@ -1,0 +1,9 @@
+quality metric-dataset pairs: 160
+  Random     best-or-tied  17   sole best   7
+  KMeans++   best-or-tied  20   sole best   0
+  KMeans||   best-or-tied  22   sole best   2
+  MaxMin     best-or-tied  67   sole best  19
+  FastGKM    best-or-tied  59   sole best   9
+  GKM++      best-or-tied  76   sole best  31
+  ECKM       best-or-tied  53   sole best  18
+  CCKM       best-or-tied  54   sole best  18

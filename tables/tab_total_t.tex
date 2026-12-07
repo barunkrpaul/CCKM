@@ -1,0 +1,31 @@
+\begin{table}[htbp]
+\caption{Total runtime in milliseconds, initialisation plus Lloyd phase (lower is better): median over 30 seeded runs for the stochastic methods and over five repetitions for the deterministic methods; single thread. Bold marks the lowest value per dataset at the displayed precision.}
+\label{tab:totalt}
+\centering
+\scriptsize
+\setlength{\tabcolsep}{2.5pt}
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{@{}lcccccccc@{}}
+\toprule
+Dataset & Random & KM++ & KM$\|$ & MaxMin & FGKM & GKM++ & ECKM & CCKM \\
+\midrule
+Iris & 0.79 & 0.86 & 1.12 & \textbf{0.64} & 1.20 & 10.90 & 4.61 & 1.41 \\
+Seeds & 0.93 & 1.55 & 1.37 & \textbf{0.63} & 2.05 & 20.49 & 3.73 & 1.05 \\
+Ecoli & \textbf{1.20} & 1.30 & 2.73 & 1.57 & 14.01 & 180.94 & 11.21 & 1.50 \\
+Tetra & 1.30 & 1.48 & 2.26 & \textbf{0.71} & 5.22 & 30.45 & 10.00 & 1.09 \\
+Chainlink & \textbf{1.38} & 1.48 & 2.49 & 1.46 & 12.18 & 22.33 & 54.38 & 1.51 \\
+Flame & 0.98 & 1.23 & 1.50 & 0.84 & 1.47 & 13.57 & 4.00 & \textbf{0.69} \\
+Pathbased & 1.04 & \textbf{0.99} & 1.91 & 1.86 & 2.57 & 27.33 & 6.49 & 1.24 \\
+Aggregation & \textbf{1.61} & 1.87 & 3.35 & 1.97 & 43.59 & 253.11 & 32.95 & 1.65 \\
+R15 & \textbf{1.21} & 1.41 & 3.61 & 1.25 & 55.29 & 536.02 & 24.13 & 2.27 \\
+D31 & 5.46 & 8.22 & 28.66 & \textbf{3.54} & 3314.04 & 8595.57 & 279.21 & 5.64 \\
+Jain & 0.71 & 0.80 & 1.11 & \textbf{0.59} & 2.69 & 8.78 & 6.20 & 0.92 \\
+Compound & 0.92 & 1.50 & 1.64 & 0.89 & 8.53 & 68.50 & 7.35 & \textbf{0.88} \\
+Wine & 1.17 & 0.83 & 1.39 & \textbf{0.74} & 1.65 & 20.81 & 3.09 & 0.81 \\
+Glass & \textbf{0.81} & 1.00 & 1.82 & 0.87 & 3.47 & 40.53 & 3.92 & 1.12 \\
+Yeast & 2.87 & \textbf{2.24} & 7.37 & 2.50 & 153.90 & 1280.81 & 71.12 & 3.68 \\
+Vehicle & 1.39 & 1.93 & 4.33 & \textbf{1.22} & 18.31 & 136.32 & 25.66 & 1.45 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

@@ -1,0 +1,31 @@
+\begin{table}[htbp]
+\caption{Lloyd iterations to convergence (lower is better): mean{\scriptsize$\pm$std} over 30 seeded runs for the stochastic methods and the single value for the deterministic methods. FGKM and GKM++ perform Lloyd refinements inside their initialisation, so their final count is close to one by construction; these two methods should be compared on total runtime.}
+\label{tab:it}
+\centering
+\scriptsize
+\setlength{\tabcolsep}{2.5pt}
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{@{}lcccccccc@{}}
+\toprule
+Dataset & Random & KM++ & KM$\|$ & MaxMin & FGKM & GKM++ & ECKM & CCKM \\
+\midrule
+Iris & 6.0{\scriptsize$\pm$2.3} & 5.8{\scriptsize$\pm$1.9} & 6.2{\scriptsize$\pm$1.7} & 7.0 & \textbf{1.0} & \textbf{1.0{\scriptsize$\pm$0.0}} & 5.0 & 2.0 \\
+Seeds & 8.4{\scriptsize$\pm$2.6} & 9.2{\scriptsize$\pm$3.6} & 7.2{\scriptsize$\pm$2.0} & 4.0 & \textbf{1.0} & \textbf{1.0{\scriptsize$\pm$0.0}} & 4.0 & 4.0 \\
+Ecoli & 16.7{\scriptsize$\pm$7.4} & 16.3{\scriptsize$\pm$7.4} & 14.2{\scriptsize$\pm$7.1} & 9.0 & \textbf{1.0} & \textbf{1.0{\scriptsize$\pm$0.0}} & 9.0 & 11.0 \\
+Tetra & 5.6{\scriptsize$\pm$2.4} & 4.6{\scriptsize$\pm$1.7} & 4.5{\scriptsize$\pm$1.6} & 3.0 & \textbf{1.0} & \textbf{1.0{\scriptsize$\pm$0.0}} & 4.0 & 6.0 \\
+Chainlink & 13.6{\scriptsize$\pm$9.1} & 14.3{\scriptsize$\pm$10.2} & 13.3{\scriptsize$\pm$9.3} & 16.0 & \textbf{1.0} & 1.8{\scriptsize$\pm$1.9} & 8.0 & 26.0 \\
+Flame & 9.0{\scriptsize$\pm$2.7} & 8.2{\scriptsize$\pm$2.7} & 7.8{\scriptsize$\pm$2.7} & 8.0 & \textbf{1.0} & \textbf{1.0{\scriptsize$\pm$0.0}} & 12.0 & 6.0 \\
+Pathbased & 9.3{\scriptsize$\pm$3.4} & 7.2{\scriptsize$\pm$2.8} & 8.5{\scriptsize$\pm$3.5} & 7.0 & \textbf{1.0} & \textbf{1.0{\scriptsize$\pm$0.0}} & 11.0 & 6.0 \\
+Aggregation & 12.1{\scriptsize$\pm$5.0} & 11.6{\scriptsize$\pm$5.0} & 10.5{\scriptsize$\pm$3.9} & 9.0 & \textbf{1.0} & \textbf{1.0{\scriptsize$\pm$0.0}} & 9.0 & 21.0 \\
+R15 & 8.9{\scriptsize$\pm$2.2} & 6.3{\scriptsize$\pm$2.0} & 5.7{\scriptsize$\pm$2.3} & 4.0 & \textbf{1.0} & \textbf{1.0{\scriptsize$\pm$0.0}} & 10.0 & 11.0 \\
+D31 & 19.9{\scriptsize$\pm$6.3} & 15.0{\scriptsize$\pm$5.6} & 13.6{\scriptsize$\pm$5.9} & 13.0 & \textbf{1.0} & \textbf{1.0{\scriptsize$\pm$0.0}} & 15.0 & 31.0 \\
+Jain & 7.0{\scriptsize$\pm$1.5} & 7.1{\scriptsize$\pm$1.5} & 6.8{\scriptsize$\pm$1.7} & 7.0 & \textbf{1.0} & \textbf{1.0{\scriptsize$\pm$0.0}} & 8.0 & 6.0 \\
+Compound & 13.6{\scriptsize$\pm$4.7} & 11.6{\scriptsize$\pm$3.8} & 12.9{\scriptsize$\pm$5.6} & 9.0 & \textbf{1.0} & \textbf{1.0{\scriptsize$\pm$0.0}} & 7.0 & 11.0 \\
+Wine & 7.1{\scriptsize$\pm$2.0} & 6.8{\scriptsize$\pm$2.2} & 6.7{\scriptsize$\pm$2.0} & 9.0 & \textbf{1.0} & \textbf{1.0{\scriptsize$\pm$0.0}} & 7.0 & 5.0 \\
+Glass & 8.4{\scriptsize$\pm$2.5} & 7.8{\scriptsize$\pm$3.1} & 7.8{\scriptsize$\pm$3.0} & 8.0 & \textbf{1.0} & \textbf{1.0{\scriptsize$\pm$0.0}} & 10.0 & 7.0 \\
+Yeast & 24.0{\scriptsize$\pm$6.6} & 19.0{\scriptsize$\pm$5.2} & 22.9{\scriptsize$\pm$6.4} & 33.0 & \textbf{1.0} & \textbf{1.0{\scriptsize$\pm$0.0}} & 36.0 & 55.0 \\
+Vehicle & 15.4{\scriptsize$\pm$4.8} & 14.4{\scriptsize$\pm$4.3} & 13.2{\scriptsize$\pm$4.5} & 12.0 & \textbf{1.0} & \textbf{1.0{\scriptsize$\pm$0.0}} & 3.0 & 9.0 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

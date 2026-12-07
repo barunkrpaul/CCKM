@@ -1,0 +1,66 @@
+WCSS excess over the best of the eight methods (%), per dataset:
+method       Random  KMeans++  KMeans||  MaxMin  FastGKM  GKM++    ECKM    CCKM  CCKM-noQ
+dataset                                                                                  
+Iris           9.31      5.16      6.29    0.71     0.71   0.00   40.11   40.11      0.71
+Seeds          0.04      0.05      0.05    0.01     0.00   0.00    0.00    0.01      0.00
+Ecoli         51.80     13.58     15.53   11.06     1.98   0.00    7.70    8.94      4.89
+Tetra          3.33      0.00      0.00    0.00     0.00   0.00    0.00    0.00      0.00
+Chainlink      2.49      2.06      1.36    0.00     4.43   0.33    4.24    0.00      0.00
+Flame          1.11      0.81      1.85    0.00     0.00   0.00    0.00    1.52      4.31
+Pathbased      0.00      0.00      0.00    0.00     0.00   0.00    0.00    0.00      0.00
+Aggregation   10.52      7.00      7.51    6.69     0.90   0.00    6.68    2.34     14.83
+R15          187.83     70.47     56.83    0.00     0.00   0.00  163.71  615.35   1760.44
+D31           49.22     31.34     31.11   32.86     0.00   0.00  102.75   87.47     88.26
+Jain           0.02      0.01      0.01    0.00     0.00   0.00    0.00    0.00      0.00
+Compound       6.86      5.18      5.79   15.58     1.79   0.00    1.77    7.48      2.06
+Wine           0.95      1.76      0.16    0.16     0.14   0.00    0.16    0.07      0.14
+Glass         13.14     10.26     14.31    6.95     0.63   0.00   27.96   10.81      8.83
+Yeast         16.25      3.84      6.96    7.49     0.19   0.00    0.22    0.19     32.92
+Vehicle       11.07      8.44      9.29    0.01     0.00   0.00  131.39   26.77     26.80
+median excess (%): Random=8.08, KMeans++=4.50, KMeans||=6.04, MaxMin=0.09, FastGKM=0.07, GKM++=0.00, ECKM=3.00, CCKM=1.93
+
+Initialisation time ratio to CCKM, per dataset (min / median / max):
+  Random           0.11       0.19       0.28
+  KMeans++         0.31       0.80       6.11
+  KMeans||         1.09       3.70      66.47
+  MaxMin           0.11       0.32       1.63
+  FastGKM          1.72      27.86    9321.87
+  GKM++           30.47     146.71   24196.45
+  ECKM            10.12      34.76     775.94
+  CCKM             1.00       1.00       1.00
+max CCKM init (ms): 0.397
+
+Total time: number of datasets on which CCKM is faster than each baseline:
+  Random     4 of 16
+  KMeans++   8 of 16
+  KMeans||   15 of 16
+  MaxMin     5 of 16
+  FastGKM    15 of 16
+  GKM++      16 of 16
+  ECKM       16 of 16
+
+IT: CCKM below Random mean on: Iris, Seeds, Ecoli, Flame, Pathbased, Jain, Compound, Wine, Glass, Vehicle
+IT: CCKM above Random mean on: Tetra, Chainlink, Aggregation, R15, D31, Yeast
+
+Ablation ARI (CCKM minus noQ): higher on Seeds, Ecoli, Aggregation, R15, D31, Wine, Yeast | equal (4 d.p.) on Tetra, Chainlink, Pathbased, Jain, Vehicle | lower on Iris, Flame, Compound, Glass
+Ablation ARI difference by dataset: Iris=-0.17520, Seeds=+0.01076, Ecoli=+0.13757, Tetra=+0.00000, Chainlink=+0.00000, Flame=-0.04462, Pathbased=+0.00000, Aggregation=+0.10533, R15=+0.10461, D31=+0.00582, Jain=+0.00000, Compound=-0.04522, Wine=+0.05128, Glass=-0.02822, Yeast=+0.01412, Vehicle=-0.00001
+
+Non-empty clusters in the final partition (k requested):
+method       CCKM  CCKM-noQ
+dataset                    
+Iris            3         3
+Seeds           3         3
+Ecoli           8         8
+Tetra           4         4
+Chainlink       2         2
+Flame           2         2
+Pathbased       3         3
+Aggregation     7         7
+R15            15        15
+D31            31        31
+Jain            2         2
+Compound        6         6
+Wine            3         3
+Glass           6         6
+Yeast          10        10
+Vehicle         4         4

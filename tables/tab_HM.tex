@@ -1,0 +1,31 @@
+\begin{table}[htbp]
+\caption{Homogeneity (higher is better): mean{\scriptsize$\pm$std} over 30 seeded runs for the stochastic methods (Random, KM++, KM$\|$, GKM++) and the single value for the deterministic methods (MaxMin, FGKM, ECKM, CCKM). Bold marks the best mean per dataset at the displayed precision and does not denote statistical significance.}
+\label{tab:hm}
+\centering
+\scriptsize
+\setlength{\tabcolsep}{2.5pt}
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{@{}lcccccccc@{}}
+\toprule
+Dataset & Random & KM++ & KM$\|$ & MaxMin & FGKM & GKM++ & ECKM & CCKM \\
+\midrule
+Iris & 0.6334{\scriptsize$\pm$0.0435} & 0.6424{\scriptsize$\pm$0.0370} & 0.6323{\scriptsize$\pm$0.0437} & \textbf{0.6605} & \textbf{0.6605} & 0.6458{\scriptsize$\pm$0.0076} & 0.5794 & 0.5794 \\
+Seeds & 0.7370{\scriptsize$\pm$0.0147} & 0.7344{\scriptsize$\pm$0.0147} & 0.7339{\scriptsize$\pm$0.0114} & \textbf{0.7496} & 0.7277 & 0.7277{\scriptsize$\pm$0.0000} & 0.7277 & 0.7377 \\
+Ecoli & 0.6870{\scriptsize$\pm$0.0302} & 0.6844{\scriptsize$\pm$0.0236} & 0.6794{\scriptsize$\pm$0.0246} & 0.6518 & 0.6898 & \textbf{0.6981{\scriptsize$\pm$0.0030}} & 0.6775 & 0.6318 \\
+Tetra & 0.9914{\scriptsize$\pm$0.0470} & \textbf{1.0000{\scriptsize$\pm$0.0000}} & \textbf{1.0000{\scriptsize$\pm$0.0000}} & \textbf{1.0000} & \textbf{1.0000} & \textbf{1.0000{\scriptsize$\pm$0.0000}} & \textbf{1.0000} & \textbf{1.0000} \\
+Chainlink & 0.1176{\scriptsize$\pm$0.1347} & 0.1062{\scriptsize$\pm$0.1348} & 0.0576{\scriptsize$\pm$0.1119} & 0.0001 & \textbf{0.2879} & 0.0187{\scriptsize$\pm$0.0699} & 0.2758 & 0.0001 \\
+Flame & \textbf{0.4283{\scriptsize$\pm$0.0368}} & 0.4162{\scriptsize$\pm$0.0313} & 0.4007{\scriptsize$\pm$0.1135} & 0.3808 & 0.3808 & 0.3855{\scriptsize$\pm$0.0078} & 0.3808 & 0.4224 \\
+Pathbased & \textbf{0.5323{\scriptsize$\pm$0.0000}} & \textbf{0.5323{\scriptsize$\pm$0.0000}} & \textbf{0.5323{\scriptsize$\pm$0.0000}} & \textbf{0.5323} & \textbf{0.5323} & \textbf{0.5323{\scriptsize$\pm$0.0000}} & \textbf{0.5323} & \textbf{0.5323} \\
+Aggregation & 0.8545{\scriptsize$\pm$0.0359} & 0.8746{\scriptsize$\pm$0.0229} & 0.8623{\scriptsize$\pm$0.0387} & 0.8818 & 0.8832 & 0.8792{\scriptsize$\pm$0.0047} & 0.8830 & \textbf{0.8920} \\
+R15 & 0.8989{\scriptsize$\pm$0.0531} & 0.9336{\scriptsize$\pm$0.0380} & 0.9458{\scriptsize$\pm$0.0351} & \textbf{0.9942} & \textbf{0.9942} & \textbf{0.9942{\scriptsize$\pm$0.0000}} & 0.8585 & 0.9161 \\
+D31 & 0.9082{\scriptsize$\pm$0.0198} & 0.9296{\scriptsize$\pm$0.0142} & 0.9280{\scriptsize$\pm$0.0171} & 0.9169 & 0.9685 & \textbf{0.9688{\scriptsize$\pm$0.0004}} & 0.8594 & 0.8738 \\
+Jain & 0.5438{\scriptsize$\pm$0.0079} & 0.5479{\scriptsize$\pm$0.0066} & 0.5458{\scriptsize$\pm$0.0076} & \textbf{0.5515} & \textbf{0.5515} & \textbf{0.5515{\scriptsize$\pm$0.0000}} & \textbf{0.5515} & \textbf{0.5515} \\
+Compound & 0.7227{\scriptsize$\pm$0.0405} & 0.7320{\scriptsize$\pm$0.0376} & 0.7285{\scriptsize$\pm$0.0378} & \textbf{0.7895} & 0.7186 & 0.7550{\scriptsize$\pm$0.0024} & 0.7163 & 0.6912 \\
+Wine & 0.8524{\scriptsize$\pm$0.0883} & 0.8386{\scriptsize$\pm$0.1123} & 0.8663{\scriptsize$\pm$0.0164} & 0.8639 & 0.8502 & 0.8788{\scriptsize$\pm$0.0000} & 0.8639 & \textbf{0.8954} \\
+Glass & 0.3096{\scriptsize$\pm$0.0340} & 0.3082{\scriptsize$\pm$0.0395} & 0.2978{\scriptsize$\pm$0.0317} & 0.3110 & \textbf{0.3233} & 0.3078{\scriptsize$\pm$0.0031} & 0.3222 & 0.2696 \\
+Yeast & 0.3188{\scriptsize$\pm$0.0106} & 0.3219{\scriptsize$\pm$0.0055} & 0.3213{\scriptsize$\pm$0.0076} & 0.3061 & 0.3224 & \textbf{0.3276{\scriptsize$\pm$0.0022}} & 0.3234 & 0.3211 \\
+Vehicle & 0.1049{\scriptsize$\pm$0.0224} & 0.1018{\scriptsize$\pm$0.0197} & \textbf{0.1093{\scriptsize$\pm$0.0228}} & 0.1039 & 0.1059 & 0.1059{\scriptsize$\pm$0.0000} & 0.0086 & 0.1091 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

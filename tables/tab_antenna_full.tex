@@ -1,0 +1,28 @@
+\begin{table}[htbp]
+\caption{Outcome of the complete ANTENNA procedure, with its feature-selection step (threshold $0.5$ on the Davies--Bouldin index of each feature), on the sixteen datasets. The ARI is that of the partition obtained on the retained features.}
+\label{tab:antennafull}
+\centering
+\small
+\begin{tabular}{@{}lrrlc@{}}
+\toprule
+Dataset & Features & Retained & Outcome & ARI \\
+\midrule
+Iris & 4 & 1 & seeds obtained & 0.8858 \\
+Seeds & 7 & 0 & no feature retained & -- \\
+Ecoli & 7 & 2 & fewer than $k$ patterns & -- \\
+Tetra & 3 & 0 & no feature retained & -- \\
+Chainlink & 3 & 0 & no feature retained & -- \\
+Flame & 2 & 0 & no feature retained & -- \\
+Pathbased & 2 & 0 & no feature retained & -- \\
+Aggregation & 2 & 0 & no feature retained & -- \\
+R15 & 2 & 0 & no feature retained & -- \\
+D31 & 2 & 0 & no feature retained & -- \\
+Jain & 2 & 0 & no feature retained & -- \\
+Compound & 2 & 0 & no feature retained & -- \\
+Wine & 13 & 0 & no feature retained & -- \\
+Glass & 9 & 5 & seeds obtained & 0.1598 \\
+Yeast & 8 & 3 & fewer than $k$ patterns & -- \\
+Vehicle & 18 & 0 & no feature retained & -- \\
+\bottomrule
+\end{tabular}
+\end{table}

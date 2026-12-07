@@ -1,0 +1,31 @@
+\begin{table}[htbp]
+\caption{Calinski--Harabasz index (higher is better): mean{\scriptsize$\pm$std} over 30 seeded runs for the stochastic methods (Random, KM++, KM$\|$, GKM++) and the single value for the deterministic methods (MaxMin, FGKM, ECKM, CCKM). Bold marks the best mean per dataset at the displayed precision and does not denote statistical significance.}
+\label{tab:ch}
+\centering
+\scriptsize
+\setlength{\tabcolsep}{2.5pt}
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{@{}lcccccccc@{}}
+\toprule
+Dataset & Random & KM++ & KM$\|$ & MaxMin & FGKM & GKM++ & ECKM & CCKM \\
+\midrule
+Iris & 218.0{\scriptsize$\pm$37.5} & 227.3{\scriptsize$\pm$29.7} & 224.6{\scriptsize$\pm$31.9} & 236.8 & 236.8 & \textbf{239.0{\scriptsize$\pm$0.2}} & 149.6 & 149.6 \\
+Seeds & 249.6{\scriptsize$\pm$0.2} & 249.6{\scriptsize$\pm$0.2} & 249.6{\scriptsize$\pm$0.2} & \textbf{249.8} & \textbf{249.8} & \textbf{249.8{\scriptsize$\pm$0.0}} & \textbf{249.8} & 249.7 \\
+Ecoli & 93.2{\scriptsize$\pm$18.8} & 143.3{\scriptsize$\pm$28.8} & 139.7{\scriptsize$\pm$27.7} & 142.2 & 159.0 & \textbf{163.1{\scriptsize$\pm$0.1}} & 148.1 & 145.9 \\
+Tetra & 409.3{\scriptsize$\pm$50.3} & \textbf{418.5{\scriptsize$\pm$0.0}} & \textbf{418.5{\scriptsize$\pm$0.0}} & \textbf{418.5} & \textbf{418.5} & \textbf{418.5{\scriptsize$\pm$0.0}} & \textbf{418.5} & \textbf{418.5} \\
+Chainlink & 340.9{\scriptsize$\pm$32.6} & 346.6{\scriptsize$\pm$33.0} & 355.8{\scriptsize$\pm$30.6} & \textbf{373.5} & 315.3 & 369.1{\scriptsize$\pm$14.1} & 317.6 & \textbf{373.5} \\
+Flame & 148.5{\scriptsize$\pm$3.6} & 149.7{\scriptsize$\pm$3.8} & 146.0{\scriptsize$\pm$10.4} & \textbf{152.8} & \textbf{152.8} & \textbf{152.8{\scriptsize$\pm$0.0}} & \textbf{152.8} & 146.9 \\
+Pathbased & \textbf{304.6{\scriptsize$\pm$0.0}} & \textbf{304.6{\scriptsize$\pm$0.0}} & \textbf{304.6{\scriptsize$\pm$0.0}} & \textbf{304.6} & \textbf{304.6} & \textbf{304.6{\scriptsize$\pm$0.0}} & \textbf{304.6} & \textbf{304.6} \\
+Aggregation & 1169.2{\scriptsize$\pm$120.2} & 1207.7{\scriptsize$\pm$101.1} & 1201.5{\scriptsize$\pm$103.8} & 1203.4 & 1279.7 & \textbf{1292.5{\scriptsize$\pm$0.9}} & 1203.5 & 1260.0 \\
+R15 & 2111.7{\scriptsize$\pm$905.7} & 3062.2{\scriptsize$\pm$874.8} & 3313.8{\scriptsize$\pm$898.3} & \textbf{4871.9} & \textbf{4871.9} & \textbf{4871.9{\scriptsize$\pm$0.0}} & 1821.5 & 645.1 \\
+D31 & 6171.9{\scriptsize$\pm$821.0} & 6966.3{\scriptsize$\pm$622.8} & 7004.3{\scriptsize$\pm$754.8} & 6832.1 & 9109.9 & \textbf{9110.0{\scriptsize$\pm$0.1}} & 4441.6 & 4811.8 \\
+Jain & 487.5{\scriptsize$\pm$0.1} & \textbf{487.6{\scriptsize$\pm$0.1}} & 487.5{\scriptsize$\pm$0.1} & \textbf{487.6} & \textbf{487.6} & \textbf{487.6{\scriptsize$\pm$0.0}} & \textbf{487.6} & \textbf{487.6} \\
+Compound & 614.6{\scriptsize$\pm$51.2} & 624.2{\scriptsize$\pm$43.1} & 620.9{\scriptsize$\pm$47.7} & 558.4 & 644.7 & \textbf{657.6{\scriptsize$\pm$0.3}} & 644.9 & 606.4 \\
+Wine & 69.7{\scriptsize$\pm$5.5} & 68.6{\scriptsize$\pm$7.7} & 70.7{\scriptsize$\pm$0.2} & 70.7 & 70.7 & \textbf{70.9{\scriptsize$\pm$0.0}} & 70.7 & 70.8 \\
+Glass & 51.4{\scriptsize$\pm$8.0} & 53.6{\scriptsize$\pm$6.4} & 50.5{\scriptsize$\pm$8.2} & 56.1 & 62.2 & \textbf{62.9{\scriptsize$\pm$0.1}} & 40.0 & 52.7 \\
+Yeast & 260.5{\scriptsize$\pm$65.4} & 302.2{\scriptsize$\pm$33.9} & 291.1{\scriptsize$\pm$46.1} & 283.6 & 316.2 & \textbf{317.1{\scriptsize$\pm$0.0}} & 316.0 & 316.1 \\
+Vehicle & 363.5{\scriptsize$\pm$24.4} & 380.1{\scriptsize$\pm$35.8} & 375.1{\scriptsize$\pm$36.8} & 433.9 & \textbf{434.0} & \textbf{434.0{\scriptsize$\pm$0.0}} & 28.2 & 283.0 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}
