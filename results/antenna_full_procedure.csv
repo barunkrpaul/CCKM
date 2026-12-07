@@ -1,0 +1,17 @@
+dataset,features,retained,min_db,status,IT,ARI,NMI
+Iris,4,1,0.46619792487503364,ok,2.0,0.8857921001989628,0.870521418179061
+Seeds,7,0,0.5312324716263798,no feature retained,,,
+Ecoli,7,2,8.3156471703146e-18,no seeds,,,
+Tetra,3,0,0.5892079001680566,no feature retained,,,
+Chainlink,3,0,0.5871791406028124,no feature retained,,,
+Flame,2,0,0.6097516688186511,no feature retained,,,
+Pathbased,2,0,0.6402663369654061,no feature retained,,,
+Aggregation,2,0,0.6114284573009904,no feature retained,,,
+R15,2,0,0.5848064892779894,no feature retained,,,
+D31,2,0,0.5857698371486081,no feature retained,,,
+Jain,2,0,0.5908603159121076,no feature retained,,,
+Compound,2,0,0.5843501733402271,no feature retained,,,
+Wine,13,0,0.5997866621070803,no feature retained,,,
+Glass,9,5,0.30617321735970354,ok,10.0,0.159776312628278,0.2984454090852913
+Yeast,8,3,2.213568527091774e-16,no seeds,,,
+Vehicle,18,0,0.5144041605480675,no feature retained,,,
