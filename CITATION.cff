@@ -1,18 +1,15 @@
 cff-version: 1.2.0
-
-title: "CCKM: A Modified k-means Clustering using Concentric Circles"
-
+message: "If you use this software, please cite the associated paper."
+type: software
+title: "CCKM: A concentric-circle guided deterministic initialisation strategy for k-means clustering"
 authors:
   - family-names: Paul
-    given-names: Barun Kr
-
+    given-names: Barun Kr.
+    orcid: "https://orcid.org/0009-0003-4304-5081"
   - family-names: Giri
     given-names: Kinsuk
-
-version: 1.0.0
-
-date-released: 2026-06-10
-
+    orcid: "https://orcid.org/0000-0003-2671-3079"
+version: 2.0.0
+date-released: 2026-12-07
 license: MIT
-
-message: "If you use this software, please cite the associated paper."
+repository-code: "https://github.com/barunkrpaul/CCKM"
