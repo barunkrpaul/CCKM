@@ -107,7 +107,7 @@ space, without PCA, and replaces the evaluation of that release.
 
 ## Licence
 
-See the `LICENSE` file.
+MIT. See the `LICENSE` file.
 
 ## Contact
 
